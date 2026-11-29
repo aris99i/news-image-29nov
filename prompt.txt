@@ -1,0 +1,23 @@
+bikin bro
+
+Kata-kata ar (verbatim, 29 Nov 2026 ~12:14 WIB) saat menyetujui build entri
+ini, setelah "masih gak bro" sempat salah dibaca sebagai penolakan.
+
+Konteks: edisi make.fun news-image 29 Nov 2026 ("Sum up 29 November's world
+news in one image") — LIVE + GRATIS, $100 / 50 tempat, deadline entri
+Selasa 1 Des 2026 07:00 WIB. Pagi 07:06 WIB ar ditawari build saat
+pendaftar masih 1 orang; ralat 08:06 WIB karena angka itu basi (1.369
+pendaftar jam 08:05, 2.829 jam 10:06) — keunggulan early-entry hilang,
+peluang normal. ar ditanya "gas atau skip?", jawab "masih gak bro" yang
+sempat salah dicatat sebagai skip; ar lalu menjelaskan maksudnya bukan
+menolak dan bertanya "kenapa gak dibuat?", lalu "bikin bro".
+
+Tugas build: riset 12 berita 29 Nov 2026 (sudah siap), gambar koran
+"THE WORLD — Sunday, 29 November 2026" (1024x1024, 7 cerita, lead pemilu
+Taiwan + referendum nuklir lolos 62%), repo aris99i/news-image-29nov.
+
+Verifikasi lead sebelum build: pemilu Taiwan (KMT 11 / DPP 10 / 1 independen,
+referendum 7.434.677 ya vs 4.557.768 tidak) dan pemilu sela Spanyol 29 Nov
+terkonfirmasi lewat pencarian web; ledakan sekolah Kunar (10 tewas, 110 luka)
+dan serangan udara Myanmar (~60 tewas, 21 di pernikahan Moe Bye) juga
+terkonfirmasi.
